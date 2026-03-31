@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@sylphai/adal-cli-darwin-arm64": "^0.2.3"
+  }
+}
